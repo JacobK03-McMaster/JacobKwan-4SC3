@@ -88,7 +88,7 @@ window.SITE_CONFIG = {
     objectivesTitle: "Project Objectives",
     objectivesBullets: [
 			"Build the digital simulation and HDV baseline.",
-			"Compare 100% CAV beahviours against the baseline.",
+			"Compare 100% CAV behaviours against the baseline.",
 			"Evaluate the effects of a signal timing intervention.",
 			"Present results in different styles through KPIs, figures, and a showcase website."
     ]
@@ -182,11 +182,11 @@ window.SITE_CONFIG = {
 
 			discussionTitle: "Discussion",
 			discussionBullets: [
-				"The recommendation is for the City not to implement the 41 s green on this evidence alone, and to commission further analysis with field data, delay metrics, and both approaches.",
-				"Baseline (100% HDV) on edge E78 fits well (R² = 0.841) with about 816 veh/h capacity, and speeds below 2 m/s at about 100 veh/km indicate queue buildup.",
-				"The 100% AV scenario is nearly identical (R² = 0.836, about 822 veh/h), since the signal, not car-following, governs speed on this edge.",
-				"The 41 s east-west green gives a mixed result: capacity rises about 2.5% to about 837 veh/h, but R² falls to 0.744.",
-				"Limitations include assumed inputs, a single run and edge, and no calibration, so the evidence supports further study, not implementation."
+				"The recommendation is for the city not to implement the 50% longer east-west green on this evidence alone, and to commission further analysis with field data, delay metrics, and the cross-street approaches.",
+				"Baseline (100% HDV) on edge E78 fits well (R² = 0.828) with about 829 veh/h capacity (vf × kj / 4), and speeds of about 2 m/s at roughly 100 veh/km indicate queue buildup",
+				"The 100% CAV scenario fits similarly (R² = 0.821) but with a lower capacity of about 776 veh/h (-6%), a higher free-flow speed (7.69 vs. 7.12 m/s), and a lower jam density (112 vs. 129 veh/km).",
+				"The longer green gives a mixed result: capacity rises only about 1.7% to about 843 veh/h, while mean density rises from about 65 to 76 veh/km, mean speed falls from about 3.5 to 3.1 m/s, and R² drops slightly to 0.812.",
+				"Limitations include a single run and a single edge, a fit skewed by one outlier near 128 veh/km, no cross-street delay data, and no calibration, so the evidence supports further study, not implementation."
 			]
 		},
 
